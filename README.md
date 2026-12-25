@@ -12,6 +12,12 @@ Mizuno reviews how pattern recognition can help researchers identify and compare
 
 ## Preprints and code
 
+### How SMILES notation affects molecular predictions
+
+Kikuchi et al. studied how different ways of writing the same molecule can affect chemical language models. The 2026 revision examines when a model can use notation as a shortcut in benchmark tests.
+
+[First preprint (2025)](https://arxiv.org/abs/2505.07139v1) · [Revised preprint (2026)](https://arxiv.org/abs/2505.07139v6) · [Code and experiments](https://github.com/mizuno-group/smiles-notation-inconsistency)
+
 ### Selecting reference compounds for toxicity assays
 
 Ohto et al. studied how the choice of reference compounds affects the chemical and toxicological diversity of a test set. The study first appeared as a preprint in 2025 and was published in 2026.
@@ -33,26 +39,27 @@ This toxicity benchmark uses dates from patent records to separate earlier compo
 [Datasets on Hugging Face](https://huggingface.co/collections/mizuno-group/patent-time-split) · [Analysis code](https://github.com/mizuno-group/patent_time_split)
 
 <details>
-<summary>Members and alumni listed in the original 2025 overview</summary>
+<summary>Group members and alumni at the close of the 2025 academic year</summary>
 
-### Members
+**Principal investigator** · [Tadahaya Mizuno](https://github.com/tadahayamiz)
 
-- [Iori Azuma](https://github.com/groovy-phazuma)
+**Continuing students**
+
 - [Takumi Iwasaka](https://github.com/T-IWASAKA)
 - [Yasuhiro Yoshikai](https://github.com/yyoshikai)
 - [Tomoka Nakagawa](https://github.com/TomokaNAKAGAWA)
 - [Yohei Ohto](https://github.com/YoheiOhto)
 - [Yosuke Kikuchi](https://github.com/KikuchiY16)
 - [Mei Yoshikawa](https://github.com/DevWithKaiju)
-- [Takuho Ri](https://github.com/Lzh-Function)
+- [Zehao Li (Takuho Ri)](https://github.com/Lzh-Function)
 - [Ryuki Honzawa](https://github.com/Honzawa-Ryu)
-- [Tadahaya Mizuno](https://github.com/tadahayamiz) (Principal Investigator)
 
-### Alumni
+**Alumni** (academic year of graduation)
 
-- [Shotaro Maedera (2022)](https://github.com/ShotaroMaedera)
-- [Katsuhisa Morita (2023)](https://github.com/KatsuhisaMorita)
+- [Iori Azuma (2025)](https://github.com/groovy-phazuma)
 - [Shumpei Nemoto (2024)](https://github.com/Nemoto-S)
+- [Katsuhisa Morita (2023)](https://github.com/KatsuhisaMorita)
+- [Shotaro Maedera (2022)](https://github.com/ShotaroMaedera)
 
 </details>
 
